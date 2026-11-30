@@ -1,0 +1,3038 @@
+{
+  "fps": 60,
+  "transitionFrames": 24,
+  "totalFrames": 10499,
+  "totalDurationSec": 174.98,
+  "voiceoverReadyCount": 13,
+  "totalScenes": 13,
+  "hasMusic": false,
+  "musicFile": null,
+  "hasRoomTone": true,
+  "roomToneFile": "audio/room-tone.wav",
+  "sfx": {
+    "click": true,
+    "whoosh": true,
+    "chime": true
+  },
+  "clips": {
+    "clips/clip-speak.mp4": false,
+    "clips/clip-options.mp4": false,
+    "clips/clip-report.mp4": false
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "slug": "open",
+      "title": "Opening — Just say what’s wrong",
+      "text": "Everyone deserves to be understood when they're unwell. And the easiest way to be understood is to speak, in your own language.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-1.mp3",
+      "audioDurationSec": 7.419,
+      "leadInSec": 0.25,
+      "startFrame": 0,
+      "durationInFrames": 529,
+      "durationSec": 8.817,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "Everyone",
+          "startMs": 285,
+          "endMs": 680,
+          "timestampMs": 483,
+          "confidence": 1
+        },
+        {
+          "text": " deserves",
+          "startMs": 703,
+          "endMs": 1109,
+          "timestampMs": 906,
+          "confidence": 1
+        },
+        {
+          "text": " to",
+          "startMs": 1144,
+          "endMs": 1204,
+          "timestampMs": 1174,
+          "confidence": 1
+        },
+        {
+          "text": " be",
+          "startMs": 1248,
+          "endMs": 1330,
+          "timestampMs": 1289,
+          "confidence": 1
+        },
+        {
+          "text": " understood",
+          "startMs": 1388,
+          "endMs": 1875,
+          "timestampMs": 1632,
+          "confidence": 1
+        },
+        {
+          "text": " when",
+          "startMs": 1910,
+          "endMs": 2015,
+          "timestampMs": 1963,
+          "confidence": 1
+        },
+        {
+          "text": " they're",
+          "startMs": 2050,
+          "endMs": 2270,
+          "timestampMs": 2160,
+          "confidence": 1
+        },
+        {
+          "text": " unwell.",
+          "startMs": 2317,
+          "endMs": 2944,
+          "timestampMs": 2631,
+          "confidence": 1
+        },
+        {
+          "text": " And",
+          "startMs": 3327,
+          "endMs": 3454,
+          "timestampMs": 3391,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 3501,
+          "endMs": 3570,
+          "timestampMs": 3536,
+          "confidence": 1
+        },
+        {
+          "text": " easiest",
+          "startMs": 3640,
+          "endMs": 4046,
+          "timestampMs": 3843,
+          "confidence": 1
+        },
+        {
+          "text": " way",
+          "startMs": 4105,
+          "endMs": 4232,
+          "timestampMs": 4169,
+          "confidence": 1
+        },
+        {
+          "text": " to",
+          "startMs": 4279,
+          "endMs": 4339,
+          "timestampMs": 4309,
+          "confidence": 1
+        },
+        {
+          "text": " be",
+          "startMs": 4372,
+          "endMs": 4464,
+          "timestampMs": 4418,
+          "confidence": 1
+        },
+        {
+          "text": " understood",
+          "startMs": 4511,
+          "endMs": 5091,
+          "timestampMs": 4801,
+          "confidence": 1
+        },
+        {
+          "text": " is",
+          "startMs": 5161,
+          "endMs": 5266,
+          "timestampMs": 5214,
+          "confidence": 1
+        },
+        {
+          "text": " to",
+          "startMs": 5324,
+          "endMs": 5393,
+          "timestampMs": 5359,
+          "confidence": 1
+        },
+        {
+          "text": " speak,",
+          "startMs": 5486,
+          "endMs": 6055,
+          "timestampMs": 5771,
+          "confidence": 1
+        },
+        {
+          "text": " in",
+          "startMs": 6206,
+          "endMs": 6322,
+          "timestampMs": 6264,
+          "confidence": 1
+        },
+        {
+          "text": " your",
+          "startMs": 6368,
+          "endMs": 6496,
+          "timestampMs": 6432,
+          "confidence": 1
+        },
+        {
+          "text": " own",
+          "startMs": 6554,
+          "endMs": 6705,
+          "timestampMs": 6630,
+          "confidence": 1
+        },
+        {
+          "text": " language.",
+          "startMs": 6775,
+          "endMs": 7413,
+          "timestampMs": 7094,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "steps",
+      "title": "Six steps — A lot to carry",
+      "text": "Seeing a doctor today asks a lot. Searching, comparing, booking, remembering tests, uploading reports, making sense of medical terms. That's a lot to carry, especially when you're not feeling well.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-2.mp3",
+      "audioDurationSec": 13.453,
+      "leadInSec": 0.45,
+      "startFrame": 505,
+      "durationInFrames": 897,
+      "durationSec": 14.95,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "Seeing",
+          "startMs": 496,
+          "endMs": 763,
+          "timestampMs": 630,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 798,
+          "endMs": 858,
+          "timestampMs": 828,
+          "confidence": 1
+        },
+        {
+          "text": " doctor",
+          "startMs": 880,
+          "endMs": 1216,
+          "timestampMs": 1048,
+          "confidence": 1
+        },
+        {
+          "text": " today",
+          "startMs": 1274,
+          "endMs": 1530,
+          "timestampMs": 1402,
+          "confidence": 1
+        },
+        {
+          "text": " asks",
+          "startMs": 1611,
+          "endMs": 1959,
+          "timestampMs": 1785,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 2017,
+          "endMs": 2077,
+          "timestampMs": 2047,
+          "confidence": 1
+        },
+        {
+          "text": " lot.",
+          "startMs": 2110,
+          "endMs": 2563,
+          "timestampMs": 2337,
+          "confidence": 1
+        },
+        {
+          "text": " Searching,",
+          "startMs": 2888,
+          "endMs": 3527,
+          "timestampMs": 3208,
+          "confidence": 1
+        },
+        {
+          "text": " comparing,",
+          "startMs": 3643,
+          "endMs": 4479,
+          "timestampMs": 4061,
+          "confidence": 1
+        },
+        {
+          "text": " booking,",
+          "startMs": 4595,
+          "endMs": 5233,
+          "timestampMs": 4914,
+          "confidence": 1
+        },
+        {
+          "text": " remembering",
+          "startMs": 5407,
+          "endMs": 5953,
+          "timestampMs": 5680,
+          "confidence": 1
+        },
+        {
+          "text": " tests,",
+          "startMs": 6023,
+          "endMs": 6696,
+          "timestampMs": 6360,
+          "confidence": 1
+        },
+        {
+          "text": " uploading",
+          "startMs": 6905,
+          "endMs": 7358,
+          "timestampMs": 7132,
+          "confidence": 1
+        },
+        {
+          "text": " reports,",
+          "startMs": 7428,
+          "endMs": 8147,
+          "timestampMs": 7788,
+          "confidence": 1
+        },
+        {
+          "text": " making",
+          "startMs": 8205,
+          "endMs": 8496,
+          "timestampMs": 8351,
+          "confidence": 1
+        },
+        {
+          "text": " sense",
+          "startMs": 8577,
+          "endMs": 8867,
+          "timestampMs": 8722,
+          "confidence": 1
+        },
+        {
+          "text": " of",
+          "startMs": 8902,
+          "endMs": 8962,
+          "timestampMs": 8932,
+          "confidence": 1
+        },
+        {
+          "text": " medical",
+          "startMs": 9030,
+          "endMs": 9343,
+          "timestampMs": 9187,
+          "confidence": 1
+        },
+        {
+          "text": " terms.",
+          "startMs": 9401,
+          "endMs": 10040,
+          "timestampMs": 9721,
+          "confidence": 1
+        },
+        {
+          "text": " That's",
+          "startMs": 10423,
+          "endMs": 10644,
+          "timestampMs": 10534,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 10667,
+          "endMs": 10727,
+          "timestampMs": 10697,
+          "confidence": 1
+        },
+        {
+          "text": " lot",
+          "startMs": 10748,
+          "endMs": 10934,
+          "timestampMs": 10841,
+          "confidence": 1
+        },
+        {
+          "text": " to",
+          "startMs": 10969,
+          "endMs": 11029,
+          "timestampMs": 10999,
+          "confidence": 1
+        },
+        {
+          "text": " carry,",
+          "startMs": 11073,
+          "endMs": 11642,
+          "timestampMs": 11358,
+          "confidence": 1
+        },
+        {
+          "text": " especially",
+          "startMs": 11816,
+          "endMs": 12373,
+          "timestampMs": 12095,
+          "confidence": 1
+        },
+        {
+          "text": " when",
+          "startMs": 12408,
+          "endMs": 12513,
+          "timestampMs": 12461,
+          "confidence": 1
+        },
+        {
+          "text": " you're",
+          "startMs": 12536,
+          "endMs": 12699,
+          "timestampMs": 12618,
+          "confidence": 1
+        },
+        {
+          "text": " not",
+          "startMs": 12722,
+          "endMs": 12849,
+          "timestampMs": 12786,
+          "confidence": 1
+        },
+        {
+          "text": " feeling",
+          "startMs": 12907,
+          "endMs": 13233,
+          "timestampMs": 13070,
+          "confidence": 1
+        },
+        {
+          "text": " well.",
+          "startMs": 13291,
+          "endMs": 13685,
+          "timestampMs": 13488,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "conversation",
+      "title": "CareBridge — One conversation",
+      "text": "CareBridge is a voice-first healthcare journey. One conversation, in the language you're most comfortable with. You just say what's wrong.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-3.mp3",
+      "audioDurationSec": 7.549,
+      "leadInSec": 0.45,
+      "startFrame": 1378,
+      "durationInFrames": 543,
+      "durationSec": 9.05,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "CareBridge",
+          "startMs": 520,
+          "endMs": 1042,
+          "timestampMs": 781,
+          "confidence": 1
+        },
+        {
+          "text": " is",
+          "startMs": 1077,
+          "endMs": 1158,
+          "timestampMs": 1118,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 1205,
+          "endMs": 1265,
+          "timestampMs": 1235,
+          "confidence": 1
+        },
+        {
+          "text": " voice-first",
+          "startMs": 1286,
+          "endMs": 1866,
+          "timestampMs": 1576,
+          "confidence": 1
+        },
+        {
+          "text": " healthcare",
+          "startMs": 1924,
+          "endMs": 2342,
+          "timestampMs": 2133,
+          "confidence": 1
+        },
+        {
+          "text": " journey.",
+          "startMs": 2389,
+          "endMs": 2923,
+          "timestampMs": 2656,
+          "confidence": 1
+        },
+        {
+          "text": " One",
+          "startMs": 3167,
+          "endMs": 3411,
+          "timestampMs": 3289,
+          "confidence": 1
+        },
+        {
+          "text": " conversation,",
+          "startMs": 3457,
+          "endMs": 4223,
+          "timestampMs": 3840,
+          "confidence": 1
+        },
+        {
+          "text": " in",
+          "startMs": 4246,
+          "endMs": 4306,
+          "timestampMs": 4276,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 4351,
+          "endMs": 4421,
+          "timestampMs": 4386,
+          "confidence": 1
+        },
+        {
+          "text": " language",
+          "startMs": 4467,
+          "endMs": 4850,
+          "timestampMs": 4659,
+          "confidence": 1
+        },
+        {
+          "text": " you're",
+          "startMs": 4885,
+          "endMs": 5048,
+          "timestampMs": 4967,
+          "confidence": 1
+        },
+        {
+          "text": " most",
+          "startMs": 5071,
+          "endMs": 5280,
+          "timestampMs": 5176,
+          "confidence": 1
+        },
+        {
+          "text": " comfortable",
+          "startMs": 5338,
+          "endMs": 5802,
+          "timestampMs": 5570,
+          "confidence": 1
+        },
+        {
+          "text": " with.",
+          "startMs": 5825,
+          "endMs": 6209,
+          "timestampMs": 6017,
+          "confidence": 1
+        },
+        {
+          "text": " You",
+          "startMs": 6534,
+          "endMs": 6650,
+          "timestampMs": 6592,
+          "confidence": 1
+        },
+        {
+          "text": " just",
+          "startMs": 6719,
+          "endMs": 6859,
+          "timestampMs": 6789,
+          "confidence": 1
+        },
+        {
+          "text": " say",
+          "startMs": 6894,
+          "endMs": 7021,
+          "timestampMs": 6958,
+          "confidence": 1
+        },
+        {
+          "text": " what's",
+          "startMs": 7056,
+          "endMs": 7242,
+          "timestampMs": 7149,
+          "confidence": 1
+        },
+        {
+          "text": " wrong.",
+          "startMs": 7265,
+          "endMs": 7729,
+          "timestampMs": 7497,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "speak",
+      "title": "Speaking in Tamil with Wispr Flow",
+      "text": "Here, Lakshmi speaks in Tamil using Wispr Flow. Her words appear instantly in the chat. CareBridge writes a clear symptom summary and watches for warning signs, like chest pain or trouble breathing, so urgent cases are escalated right away.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-4.mp3",
+      "audioDurationSec": 16.013,
+      "leadInSec": 0.45,
+      "startFrame": 1897,
+      "durationInFrames": 1061,
+      "durationSec": 17.683,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "Here,",
+          "startMs": 508,
+          "endMs": 1030,
+          "timestampMs": 769,
+          "confidence": 1
+        },
+        {
+          "text": " Lakshmi",
+          "startMs": 1205,
+          "endMs": 1681,
+          "timestampMs": 1443,
+          "confidence": 1
+        },
+        {
+          "text": " speaks",
+          "startMs": 1750,
+          "endMs": 2075,
+          "timestampMs": 1913,
+          "confidence": 1
+        },
+        {
+          "text": " in",
+          "startMs": 2122,
+          "endMs": 2215,
+          "timestampMs": 2169,
+          "confidence": 1
+        },
+        {
+          "text": " Tamil",
+          "startMs": 2296,
+          "endMs": 2702,
+          "timestampMs": 2499,
+          "confidence": 1
+        },
+        {
+          "text": " using",
+          "startMs": 2818,
+          "endMs": 3132,
+          "timestampMs": 2975,
+          "confidence": 1
+        },
+        {
+          "text": " Wispr",
+          "startMs": 3213,
+          "endMs": 3561,
+          "timestampMs": 3387,
+          "confidence": 1
+        },
+        {
+          "text": " Flow.",
+          "startMs": 3631,
+          "endMs": 4154,
+          "timestampMs": 3893,
+          "confidence": 1
+        },
+        {
+          "text": " Her",
+          "startMs": 4537,
+          "endMs": 4676,
+          "timestampMs": 4607,
+          "confidence": 1
+        },
+        {
+          "text": " words",
+          "startMs": 4734,
+          "endMs": 4990,
+          "timestampMs": 4862,
+          "confidence": 1
+        },
+        {
+          "text": " appear",
+          "startMs": 5013,
+          "endMs": 5280,
+          "timestampMs": 5147,
+          "confidence": 1
+        },
+        {
+          "text": " instantly",
+          "startMs": 5361,
+          "endMs": 5872,
+          "timestampMs": 5617,
+          "confidence": 1
+        },
+        {
+          "text": " in",
+          "startMs": 5930,
+          "endMs": 5990,
+          "timestampMs": 5960,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 6034,
+          "endMs": 6104,
+          "timestampMs": 6069,
+          "confidence": 1
+        },
+        {
+          "text": " chat.",
+          "startMs": 6150,
+          "endMs": 6696,
+          "timestampMs": 6423,
+          "confidence": 1
+        },
+        {
+          "text": " CareBridge",
+          "startMs": 7207,
+          "endMs": 7764,
+          "timestampMs": 7486,
+          "confidence": 1
+        },
+        {
+          "text": " writes",
+          "startMs": 7799,
+          "endMs": 8043,
+          "timestampMs": 7921,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 8078,
+          "endMs": 8138,
+          "timestampMs": 8108,
+          "confidence": 1
+        },
+        {
+          "text": " clear",
+          "startMs": 8171,
+          "endMs": 8449,
+          "timestampMs": 8310,
+          "confidence": 1
+        },
+        {
+          "text": " symptom",
+          "startMs": 8531,
+          "endMs": 8902,
+          "timestampMs": 8717,
+          "confidence": 1
+        },
+        {
+          "text": " summary",
+          "startMs": 8995,
+          "endMs": 9390,
+          "timestampMs": 9193,
+          "confidence": 1
+        },
+        {
+          "text": " and",
+          "startMs": 9459,
+          "endMs": 9575,
+          "timestampMs": 9517,
+          "confidence": 1
+        },
+        {
+          "text": " watches",
+          "startMs": 9657,
+          "endMs": 10017,
+          "timestampMs": 9837,
+          "confidence": 1
+        },
+        {
+          "text": " for",
+          "startMs": 10075,
+          "endMs": 10191,
+          "timestampMs": 10133,
+          "confidence": 1
+        },
+        {
+          "text": " warning",
+          "startMs": 10249,
+          "endMs": 10574,
+          "timestampMs": 10412,
+          "confidence": 1
+        },
+        {
+          "text": " signs,",
+          "startMs": 10644,
+          "endMs": 11270,
+          "timestampMs": 10957,
+          "confidence": 1
+        },
+        {
+          "text": " like",
+          "startMs": 11421,
+          "endMs": 11607,
+          "timestampMs": 11514,
+          "confidence": 1
+        },
+        {
+          "text": " chest",
+          "startMs": 11654,
+          "endMs": 11990,
+          "timestampMs": 11822,
+          "confidence": 1
+        },
+        {
+          "text": " pain",
+          "startMs": 12060,
+          "endMs": 12350,
+          "timestampMs": 12205,
+          "confidence": 1
+        },
+        {
+          "text": " or",
+          "startMs": 12408,
+          "endMs": 12490,
+          "timestampMs": 12449,
+          "confidence": 1
+        },
+        {
+          "text": " trouble",
+          "startMs": 12559,
+          "endMs": 12861,
+          "timestampMs": 12710,
+          "confidence": 1
+        },
+        {
+          "text": " breathing,",
+          "startMs": 12896,
+          "endMs": 13500,
+          "timestampMs": 13198,
+          "confidence": 1
+        },
+        {
+          "text": " so",
+          "startMs": 13674,
+          "endMs": 13813,
+          "timestampMs": 13744,
+          "confidence": 1
+        },
+        {
+          "text": " urgent",
+          "startMs": 13906,
+          "endMs": 14243,
+          "timestampMs": 14075,
+          "confidence": 1
+        },
+        {
+          "text": " cases",
+          "startMs": 14301,
+          "endMs": 14684,
+          "timestampMs": 14493,
+          "confidence": 1
+        },
+        {
+          "text": " are",
+          "startMs": 14719,
+          "endMs": 14823,
+          "timestampMs": 14771,
+          "confidence": 1
+        },
+        {
+          "text": " escalated",
+          "startMs": 14870,
+          "endMs": 15404,
+          "timestampMs": 15137,
+          "confidence": 1
+        },
+        {
+          "text": " right",
+          "startMs": 15473,
+          "endMs": 15671,
+          "timestampMs": 15572,
+          "confidence": 1
+        },
+        {
+          "text": " away.",
+          "startMs": 15694,
+          "endMs": 16193,
+          "timestampMs": 15944,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "options",
+      "title": "Four clear options & voice confirmation",
+      "text": "Next, she hears four clear options: the earliest slot, the best fit, the lowest cost, and her own doctor. She says, the second one. CareBridge asks, should I confirm? She says yes, and it's booked. Anything important is always confirmed by voice first.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-5.mp3",
+      "audioDurationSec": 17.868,
+      "leadInSec": 0.45,
+      "startFrame": 2934,
+      "durationInFrames": 1183,
+      "durationSec": 19.717,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "Next,",
+          "startMs": 496,
+          "endMs": 1007,
+          "timestampMs": 752,
+          "confidence": 1
+        },
+        {
+          "text": " she",
+          "startMs": 1042,
+          "endMs": 1181,
+          "timestampMs": 1112,
+          "confidence": 1
+        },
+        {
+          "text": " hears",
+          "startMs": 1251,
+          "endMs": 1460,
+          "timestampMs": 1356,
+          "confidence": 1
+        },
+        {
+          "text": " four",
+          "startMs": 1576,
+          "endMs": 1878,
+          "timestampMs": 1727,
+          "confidence": 1
+        },
+        {
+          "text": " clear",
+          "startMs": 1959,
+          "endMs": 2226,
+          "timestampMs": 2093,
+          "confidence": 1
+        },
+        {
+          "text": " options:",
+          "startMs": 2308,
+          "endMs": 3097,
+          "timestampMs": 2703,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 3306,
+          "endMs": 3422,
+          "timestampMs": 3364,
+          "confidence": 1
+        },
+        {
+          "text": " earliest",
+          "startMs": 3492,
+          "endMs": 3910,
+          "timestampMs": 3701,
+          "confidence": 1
+        },
+        {
+          "text": " slot,",
+          "startMs": 3933,
+          "endMs": 4444,
+          "timestampMs": 4189,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 4560,
+          "endMs": 4664,
+          "timestampMs": 4612,
+          "confidence": 1
+        },
+        {
+          "text": " best",
+          "startMs": 4722,
+          "endMs": 4978,
+          "timestampMs": 4850,
+          "confidence": 1
+        },
+        {
+          "text": " fit,",
+          "startMs": 5059,
+          "endMs": 5477,
+          "timestampMs": 5268,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 5593,
+          "endMs": 5698,
+          "timestampMs": 5646,
+          "confidence": 1
+        },
+        {
+          "text": " lowest",
+          "startMs": 5767,
+          "endMs": 6104,
+          "timestampMs": 5936,
+          "confidence": 1
+        },
+        {
+          "text": " cost,",
+          "startMs": 6174,
+          "endMs": 6754,
+          "timestampMs": 6464,
+          "confidence": 1
+        },
+        {
+          "text": " and",
+          "startMs": 6824,
+          "endMs": 6975,
+          "timestampMs": 6900,
+          "confidence": 1
+        },
+        {
+          "text": " her",
+          "startMs": 7033,
+          "endMs": 7114,
+          "timestampMs": 7074,
+          "confidence": 1
+        },
+        {
+          "text": " own",
+          "startMs": 7184,
+          "endMs": 7346,
+          "timestampMs": 7265,
+          "confidence": 1
+        },
+        {
+          "text": " doctor.",
+          "startMs": 7393,
+          "endMs": 8031,
+          "timestampMs": 7712,
+          "confidence": 1
+        },
+        {
+          "text": " She",
+          "startMs": 8414,
+          "endMs": 8554,
+          "timestampMs": 8484,
+          "confidence": 1
+        },
+        {
+          "text": " says,",
+          "startMs": 8600,
+          "endMs": 8890,
+          "timestampMs": 8745,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 8925,
+          "endMs": 9007,
+          "timestampMs": 8966,
+          "confidence": 1
+        },
+        {
+          "text": " second",
+          "startMs": 9053,
+          "endMs": 9320,
+          "timestampMs": 9187,
+          "confidence": 1
+        },
+        {
+          "text": " one.",
+          "startMs": 9390,
+          "endMs": 9726,
+          "timestampMs": 9558,
+          "confidence": 1
+        },
+        {
+          "text": " CareBridge",
+          "startMs": 10109,
+          "endMs": 10609,
+          "timestampMs": 10359,
+          "confidence": 1
+        },
+        {
+          "text": " asks,",
+          "startMs": 10655,
+          "endMs": 11270,
+          "timestampMs": 10963,
+          "confidence": 1
+        },
+        {
+          "text": " should",
+          "startMs": 11387,
+          "endMs": 11584,
+          "timestampMs": 11486,
+          "confidence": 1
+        },
+        {
+          "text": " I",
+          "startMs": 11630,
+          "endMs": 11690,
+          "timestampMs": 11660,
+          "confidence": 1
+        },
+        {
+          "text": " confirm?",
+          "startMs": 11723,
+          "endMs": 12420,
+          "timestampMs": 12072,
+          "confidence": 1
+        },
+        {
+          "text": " She",
+          "startMs": 12664,
+          "endMs": 12803,
+          "timestampMs": 12734,
+          "confidence": 1
+        },
+        {
+          "text": " says",
+          "startMs": 12849,
+          "endMs": 13035,
+          "timestampMs": 12942,
+          "confidence": 1
+        },
+        {
+          "text": " yes,",
+          "startMs": 13105,
+          "endMs": 13604,
+          "timestampMs": 13355,
+          "confidence": 1
+        },
+        {
+          "text": " and",
+          "startMs": 13662,
+          "endMs": 13801,
+          "timestampMs": 13732,
+          "confidence": 1
+        },
+        {
+          "text": " it's",
+          "startMs": 13860,
+          "endMs": 13976,
+          "timestampMs": 13918,
+          "confidence": 1
+        },
+        {
+          "text": " booked.",
+          "startMs": 14034,
+          "endMs": 14544,
+          "timestampMs": 14289,
+          "confidence": 1
+        },
+        {
+          "text": " Anything",
+          "startMs": 14928,
+          "endMs": 15299,
+          "timestampMs": 15114,
+          "confidence": 1
+        },
+        {
+          "text": " important",
+          "startMs": 15334,
+          "endMs": 15775,
+          "timestampMs": 15555,
+          "confidence": 1
+        },
+        {
+          "text": " is",
+          "startMs": 15822,
+          "endMs": 15914,
+          "timestampMs": 15868,
+          "confidence": 1
+        },
+        {
+          "text": " always",
+          "startMs": 15984,
+          "endMs": 16356,
+          "timestampMs": 16170,
+          "confidence": 1
+        },
+        {
+          "text": " confirmed",
+          "startMs": 16414,
+          "endMs": 16936,
+          "timestampMs": 16675,
+          "confidence": 1
+        },
+        {
+          "text": " by",
+          "startMs": 16994,
+          "endMs": 17110,
+          "timestampMs": 17052,
+          "confidence": 1
+        },
+        {
+          "text": " voice",
+          "startMs": 17180,
+          "endMs": 17470,
+          "timestampMs": 17325,
+          "confidence": 1
+        },
+        {
+          "text": " first.",
+          "startMs": 17517,
+          "endMs": 18051,
+          "timestampMs": 17784,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "doctor-brief",
+      "title": "Doctor one-page pre-visit brief",
+      "text": "Before the visit, the doctor gets a one-page brief: symptoms, history, medicines, and Lakshmi's own questions. So the consultation time goes to caring for her, not to asking the basics.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-6.mp3",
+      "audioDurationSec": 12.382,
+      "leadInSec": 0.45,
+      "startFrame": 4093,
+      "durationInFrames": 833,
+      "durationSec": 13.883,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "Before",
+          "startMs": 508,
+          "endMs": 810,
+          "timestampMs": 659,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 845,
+          "endMs": 914,
+          "timestampMs": 880,
+          "confidence": 1
+        },
+        {
+          "text": " visit,",
+          "startMs": 949,
+          "endMs": 1390,
+          "timestampMs": 1170,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 1541,
+          "endMs": 1634,
+          "timestampMs": 1588,
+          "confidence": 1
+        },
+        {
+          "text": " doctor",
+          "startMs": 1681,
+          "endMs": 2006,
+          "timestampMs": 1844,
+          "confidence": 1
+        },
+        {
+          "text": " gets",
+          "startMs": 2064,
+          "endMs": 2226,
+          "timestampMs": 2145,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 2261,
+          "endMs": 2321,
+          "timestampMs": 2291,
+          "confidence": 1
+        },
+        {
+          "text": " one-page",
+          "startMs": 2366,
+          "endMs": 2923,
+          "timestampMs": 2645,
+          "confidence": 1
+        },
+        {
+          "text": " brief:",
+          "startMs": 2981,
+          "endMs": 3492,
+          "timestampMs": 3237,
+          "confidence": 1
+        },
+        {
+          "text": " symptoms,",
+          "startMs": 3933,
+          "endMs": 4606,
+          "timestampMs": 4270,
+          "confidence": 1
+        },
+        {
+          "text": " history,",
+          "startMs": 4722,
+          "endMs": 5373,
+          "timestampMs": 5048,
+          "confidence": 1
+        },
+        {
+          "text": " medicines,",
+          "startMs": 5489,
+          "endMs": 6058,
+          "timestampMs": 5774,
+          "confidence": 1
+        },
+        {
+          "text": " and",
+          "startMs": 6081,
+          "endMs": 6185,
+          "timestampMs": 6133,
+          "confidence": 1
+        },
+        {
+          "text": " Lakshmi's",
+          "startMs": 6255,
+          "endMs": 6777,
+          "timestampMs": 6516,
+          "confidence": 1
+        },
+        {
+          "text": " own",
+          "startMs": 6847,
+          "endMs": 7079,
+          "timestampMs": 6963,
+          "confidence": 1
+        },
+        {
+          "text": " questions.",
+          "startMs": 7149,
+          "endMs": 7938,
+          "timestampMs": 7544,
+          "confidence": 1
+        },
+        {
+          "text": " So",
+          "startMs": 8264,
+          "endMs": 8391,
+          "timestampMs": 8328,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 8438,
+          "endMs": 8507,
+          "timestampMs": 8473,
+          "confidence": 1
+        },
+        {
+          "text": " consultation",
+          "startMs": 8542,
+          "endMs": 9239,
+          "timestampMs": 8891,
+          "confidence": 1
+        },
+        {
+          "text": " time",
+          "startMs": 9297,
+          "endMs": 9575,
+          "timestampMs": 9436,
+          "confidence": 1
+        },
+        {
+          "text": " goes",
+          "startMs": 9610,
+          "endMs": 9819,
+          "timestampMs": 9715,
+          "confidence": 1
+        },
+        {
+          "text": " to",
+          "startMs": 9866,
+          "endMs": 9926,
+          "timestampMs": 9896,
+          "confidence": 1
+        },
+        {
+          "text": " caring",
+          "startMs": 9993,
+          "endMs": 10365,
+          "timestampMs": 10179,
+          "confidence": 1
+        },
+        {
+          "text": " for",
+          "startMs": 10435,
+          "endMs": 10539,
+          "timestampMs": 10487,
+          "confidence": 1
+        },
+        {
+          "text": " her,",
+          "startMs": 10597,
+          "endMs": 10934,
+          "timestampMs": 10766,
+          "confidence": 1
+        },
+        {
+          "text": " not",
+          "startMs": 11085,
+          "endMs": 11282,
+          "timestampMs": 11184,
+          "confidence": 1
+        },
+        {
+          "text": " to",
+          "startMs": 11317,
+          "endMs": 11377,
+          "timestampMs": 11347,
+          "confidence": 1
+        },
+        {
+          "text": " asking",
+          "startMs": 11445,
+          "endMs": 11793,
+          "timestampMs": 11619,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 11851,
+          "endMs": 11921,
+          "timestampMs": 11886,
+          "confidence": 1
+        },
+        {
+          "text": " basics.",
+          "startMs": 11955,
+          "endMs": 12629,
+          "timestampMs": 12292,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "tests",
+      "title": "Test order, nearby labs & fasting prep",
+      "text": "The doctor orders a test. Lakshmi hears, in simple words, why it matters. She sees nearby labs with prices and slots, and gets a reminder with preparation instructions, like fasting.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-7.mp3",
+      "audioDurationSec": 12.722,
+      "leadInSec": 0.45,
+      "startFrame": 4902,
+      "durationInFrames": 854,
+      "durationSec": 14.233,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 508,
+          "endMs": 601,
+          "timestampMs": 555,
+          "confidence": 1
+        },
+        {
+          "text": " doctor",
+          "startMs": 647,
+          "endMs": 996,
+          "timestampMs": 822,
+          "confidence": 1
+        },
+        {
+          "text": " orders",
+          "startMs": 1077,
+          "endMs": 1379,
+          "timestampMs": 1228,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 1425,
+          "endMs": 1485,
+          "timestampMs": 1455,
+          "confidence": 1
+        },
+        {
+          "text": " test.",
+          "startMs": 1518,
+          "endMs": 2133,
+          "timestampMs": 1826,
+          "confidence": 1
+        },
+        {
+          "text": " Lakshmi",
+          "startMs": 2517,
+          "endMs": 2958,
+          "timestampMs": 2738,
+          "confidence": 1
+        },
+        {
+          "text": " hears,",
+          "startMs": 3027,
+          "endMs": 3445,
+          "timestampMs": 3236,
+          "confidence": 1
+        },
+        {
+          "text": " in",
+          "startMs": 3480,
+          "endMs": 3596,
+          "timestampMs": 3538,
+          "confidence": 1
+        },
+        {
+          "text": " simple",
+          "startMs": 3689,
+          "endMs": 4026,
+          "timestampMs": 3858,
+          "confidence": 1
+        },
+        {
+          "text": " words,",
+          "startMs": 4072,
+          "endMs": 4699,
+          "timestampMs": 4386,
+          "confidence": 1
+        },
+        {
+          "text": " why",
+          "startMs": 4873,
+          "endMs": 5164,
+          "timestampMs": 5019,
+          "confidence": 1
+        },
+        {
+          "text": " it",
+          "startMs": 5233,
+          "endMs": 5326,
+          "timestampMs": 5280,
+          "confidence": 1
+        },
+        {
+          "text": " matters.",
+          "startMs": 5373,
+          "endMs": 6000,
+          "timestampMs": 5687,
+          "confidence": 1
+        },
+        {
+          "text": " She",
+          "startMs": 6383,
+          "endMs": 6522,
+          "timestampMs": 6453,
+          "confidence": 1
+        },
+        {
+          "text": " sees",
+          "startMs": 6580,
+          "endMs": 6835,
+          "timestampMs": 6708,
+          "confidence": 1
+        },
+        {
+          "text": " nearby",
+          "startMs": 6894,
+          "endMs": 7277,
+          "timestampMs": 7086,
+          "confidence": 1
+        },
+        {
+          "text": " labs",
+          "startMs": 7393,
+          "endMs": 7753,
+          "timestampMs": 7573,
+          "confidence": 1
+        },
+        {
+          "text": " with",
+          "startMs": 7799,
+          "endMs": 7927,
+          "timestampMs": 7863,
+          "confidence": 1
+        },
+        {
+          "text": " prices",
+          "startMs": 7973,
+          "endMs": 8426,
+          "timestampMs": 8200,
+          "confidence": 1
+        },
+        {
+          "text": " and",
+          "startMs": 8472,
+          "endMs": 8554,
+          "timestampMs": 8513,
+          "confidence": 1
+        },
+        {
+          "text": " slots,",
+          "startMs": 8612,
+          "endMs": 9239,
+          "timestampMs": 8926,
+          "confidence": 1
+        },
+        {
+          "text": " and",
+          "startMs": 9308,
+          "endMs": 9448,
+          "timestampMs": 9378,
+          "confidence": 1
+        },
+        {
+          "text": " gets",
+          "startMs": 9506,
+          "endMs": 9668,
+          "timestampMs": 9587,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 9703,
+          "endMs": 9763,
+          "timestampMs": 9733,
+          "confidence": 1
+        },
+        {
+          "text": " reminder",
+          "startMs": 9784,
+          "endMs": 10249,
+          "timestampMs": 10017,
+          "confidence": 1
+        },
+        {
+          "text": " with",
+          "startMs": 10295,
+          "endMs": 10423,
+          "timestampMs": 10359,
+          "confidence": 1
+        },
+        {
+          "text": " preparation",
+          "startMs": 10469,
+          "endMs": 11062,
+          "timestampMs": 10766,
+          "confidence": 1
+        },
+        {
+          "text": " instructions,",
+          "startMs": 11120,
+          "endMs": 11990,
+          "timestampMs": 11555,
+          "confidence": 1
+        },
+        {
+          "text": " like",
+          "startMs": 12060,
+          "endMs": 12246,
+          "timestampMs": 12153,
+          "confidence": 1
+        },
+        {
+          "text": " fasting.",
+          "startMs": 12281,
+          "endMs": 12919,
+          "timestampMs": 12600,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "report",
+      "title": "Report dashboard, range bars & gentle critical alert",
+      "text": "After the test, she uploads the report. CareBridge reads every value and explains it in plain language: what is normal, what is slightly off, and what needs attention. It never diagnoses. If something is critical, it gently tells her to contact her doctor right away. And she can ask questions about the report, by voice, any time.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-8.mp3",
+      "audioDurationSec": 21.76,
+      "leadInSec": 0.45,
+      "startFrame": 5732,
+      "durationInFrames": 1411,
+      "durationSec": 23.517,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "After",
+          "startMs": 485,
+          "endMs": 717,
+          "timestampMs": 601,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 775,
+          "endMs": 845,
+          "timestampMs": 810,
+          "confidence": 1
+        },
+        {
+          "text": " test,",
+          "startMs": 891,
+          "endMs": 1379,
+          "timestampMs": 1135,
+          "confidence": 1
+        },
+        {
+          "text": " she",
+          "startMs": 1507,
+          "endMs": 1634,
+          "timestampMs": 1571,
+          "confidence": 1
+        },
+        {
+          "text": " uploads",
+          "startMs": 1715,
+          "endMs": 2168,
+          "timestampMs": 1942,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 2215,
+          "endMs": 2284,
+          "timestampMs": 2250,
+          "confidence": 1
+        },
+        {
+          "text": " report.",
+          "startMs": 2354,
+          "endMs": 2935,
+          "timestampMs": 2645,
+          "confidence": 1
+        },
+        {
+          "text": " CareBridge",
+          "startMs": 3318,
+          "endMs": 3933,
+          "timestampMs": 3626,
+          "confidence": 1
+        },
+        {
+          "text": " reads",
+          "startMs": 3991,
+          "endMs": 4235,
+          "timestampMs": 4113,
+          "confidence": 1
+        },
+        {
+          "text": " every",
+          "startMs": 4351,
+          "endMs": 4676,
+          "timestampMs": 4514,
+          "confidence": 1
+        },
+        {
+          "text": " value",
+          "startMs": 4746,
+          "endMs": 5164,
+          "timestampMs": 4955,
+          "confidence": 1
+        },
+        {
+          "text": " and",
+          "startMs": 5198,
+          "endMs": 5291,
+          "timestampMs": 5245,
+          "confidence": 1
+        },
+        {
+          "text": " explains",
+          "startMs": 5349,
+          "endMs": 5860,
+          "timestampMs": 5605,
+          "confidence": 1
+        },
+        {
+          "text": " it",
+          "startMs": 5907,
+          "endMs": 5967,
+          "timestampMs": 5937,
+          "confidence": 1
+        },
+        {
+          "text": " in",
+          "startMs": 6011,
+          "endMs": 6071,
+          "timestampMs": 6041,
+          "confidence": 1
+        },
+        {
+          "text": " plain",
+          "startMs": 6150,
+          "endMs": 6429,
+          "timestampMs": 6290,
+          "confidence": 1
+        },
+        {
+          "text": " language:",
+          "startMs": 6499,
+          "endMs": 7161,
+          "timestampMs": 6830,
+          "confidence": 1
+        },
+        {
+          "text": " what",
+          "startMs": 7335,
+          "endMs": 7509,
+          "timestampMs": 7422,
+          "confidence": 1
+        },
+        {
+          "text": " is",
+          "startMs": 7555,
+          "endMs": 7637,
+          "timestampMs": 7596,
+          "confidence": 1
+        },
+        {
+          "text": " normal,",
+          "startMs": 7753,
+          "endMs": 8368,
+          "timestampMs": 8061,
+          "confidence": 1
+        },
+        {
+          "text": " what",
+          "startMs": 8449,
+          "endMs": 8612,
+          "timestampMs": 8531,
+          "confidence": 1
+        },
+        {
+          "text": " is",
+          "startMs": 8658,
+          "endMs": 8728,
+          "timestampMs": 8693,
+          "confidence": 1
+        },
+        {
+          "text": " slightly",
+          "startMs": 8774,
+          "endMs": 9192,
+          "timestampMs": 8983,
+          "confidence": 1
+        },
+        {
+          "text": " off,",
+          "startMs": 9274,
+          "endMs": 9773,
+          "timestampMs": 9524,
+          "confidence": 1
+        },
+        {
+          "text": " and",
+          "startMs": 9901,
+          "endMs": 10051,
+          "timestampMs": 9976,
+          "confidence": 1
+        },
+        {
+          "text": " what",
+          "startMs": 10121,
+          "endMs": 10260,
+          "timestampMs": 10191,
+          "confidence": 1
+        },
+        {
+          "text": " needs",
+          "startMs": 10307,
+          "endMs": 10527,
+          "timestampMs": 10417,
+          "confidence": 1
+        },
+        {
+          "text": " attention.",
+          "startMs": 10562,
+          "endMs": 11259,
+          "timestampMs": 10911,
+          "confidence": 1
+        },
+        {
+          "text": " It",
+          "startMs": 11538,
+          "endMs": 11677,
+          "timestampMs": 11608,
+          "confidence": 1
+        },
+        {
+          "text": " never",
+          "startMs": 11723,
+          "endMs": 11932,
+          "timestampMs": 11828,
+          "confidence": 1
+        },
+        {
+          "text": " diagnoses.",
+          "startMs": 11990,
+          "endMs": 12989,
+          "timestampMs": 12490,
+          "confidence": 1
+        },
+        {
+          "text": " If",
+          "startMs": 13314,
+          "endMs": 13442,
+          "timestampMs": 13378,
+          "confidence": 1
+        },
+        {
+          "text": " something",
+          "startMs": 13488,
+          "endMs": 13778,
+          "timestampMs": 13633,
+          "confidence": 1
+        },
+        {
+          "text": " is",
+          "startMs": 13825,
+          "endMs": 13894,
+          "timestampMs": 13860,
+          "confidence": 1
+        },
+        {
+          "text": " critical,",
+          "startMs": 13964,
+          "endMs": 14579,
+          "timestampMs": 14272,
+          "confidence": 1
+        },
+        {
+          "text": " it",
+          "startMs": 14753,
+          "endMs": 14881,
+          "timestampMs": 14817,
+          "confidence": 1
+        },
+        {
+          "text": " gently",
+          "startMs": 14939,
+          "endMs": 15275,
+          "timestampMs": 15107,
+          "confidence": 1
+        },
+        {
+          "text": " tells",
+          "startMs": 15322,
+          "endMs": 15601,
+          "timestampMs": 15462,
+          "confidence": 1
+        },
+        {
+          "text": " her",
+          "startMs": 15647,
+          "endMs": 15728,
+          "timestampMs": 15688,
+          "confidence": 1
+        },
+        {
+          "text": " to",
+          "startMs": 15786,
+          "endMs": 15846,
+          "timestampMs": 15816,
+          "confidence": 1
+        },
+        {
+          "text": " contact",
+          "startMs": 15914,
+          "endMs": 16483,
+          "timestampMs": 16199,
+          "confidence": 1
+        },
+        {
+          "text": " her",
+          "startMs": 16529,
+          "endMs": 16611,
+          "timestampMs": 16570,
+          "confidence": 1
+        },
+        {
+          "text": " doctor",
+          "startMs": 16669,
+          "endMs": 17040,
+          "timestampMs": 16855,
+          "confidence": 1
+        },
+        {
+          "text": " right",
+          "startMs": 17156,
+          "endMs": 17377,
+          "timestampMs": 17267,
+          "confidence": 1
+        },
+        {
+          "text": " away.",
+          "startMs": 17412,
+          "endMs": 17888,
+          "timestampMs": 17650,
+          "confidence": 1
+        },
+        {
+          "text": " And",
+          "startMs": 18097,
+          "endMs": 18236,
+          "timestampMs": 18167,
+          "confidence": 1
+        },
+        {
+          "text": " she",
+          "startMs": 18282,
+          "endMs": 18364,
+          "timestampMs": 18323,
+          "confidence": 1
+        },
+        {
+          "text": " can",
+          "startMs": 18410,
+          "endMs": 18515,
+          "timestampMs": 18463,
+          "confidence": 1
+        },
+        {
+          "text": " ask",
+          "startMs": 18561,
+          "endMs": 18747,
+          "timestampMs": 18654,
+          "confidence": 1
+        },
+        {
+          "text": " questions",
+          "startMs": 18793,
+          "endMs": 19246,
+          "timestampMs": 19020,
+          "confidence": 1
+        },
+        {
+          "text": " about",
+          "startMs": 19281,
+          "endMs": 19467,
+          "timestampMs": 19374,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 19490,
+          "endMs": 19560,
+          "timestampMs": 19525,
+          "confidence": 1
+        },
+        {
+          "text": " report,",
+          "startMs": 19618,
+          "endMs": 20210,
+          "timestampMs": 19914,
+          "confidence": 1
+        },
+        {
+          "text": " by",
+          "startMs": 20291,
+          "endMs": 20453,
+          "timestampMs": 20372,
+          "confidence": 1
+        },
+        {
+          "text": " voice,",
+          "startMs": 20523,
+          "endMs": 21046,
+          "timestampMs": 20785,
+          "confidence": 1
+        },
+        {
+          "text": " any",
+          "startMs": 21162,
+          "endMs": 21406,
+          "timestampMs": 21284,
+          "confidence": 1
+        },
+        {
+          "text": " time.",
+          "startMs": 21464,
+          "endMs": 21963,
+          "timestampMs": 21714,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "followup",
+      "title": "Gentle follow-ups & reaching out",
+      "text": "Then gentle follow-ups begin. Did you do the test? Did you upload the report? Did you take your medicine? If there's no reply, CareBridge reaches out in more ways: a voice call, a message, and, with consent, a family member.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-9.mp3",
+      "audioDurationSec": 14.446,
+      "leadInSec": 0.45,
+      "startFrame": 7119,
+      "durationInFrames": 952,
+      "durationSec": 15.867,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 496,
+          "endMs": 717,
+          "timestampMs": 607,
+          "confidence": 1
+        },
+        {
+          "text": " gentle",
+          "startMs": 810,
+          "endMs": 1181,
+          "timestampMs": 996,
+          "confidence": 1
+        },
+        {
+          "text": " follow-ups",
+          "startMs": 1239,
+          "endMs": 1774,
+          "timestampMs": 1507,
+          "confidence": 1
+        },
+        {
+          "text": " begin.",
+          "startMs": 1832,
+          "endMs": 2447,
+          "timestampMs": 2140,
+          "confidence": 1
+        },
+        {
+          "text": " Did",
+          "startMs": 2656,
+          "endMs": 2807,
+          "timestampMs": 2732,
+          "confidence": 1
+        },
+        {
+          "text": " you",
+          "startMs": 2853,
+          "endMs": 2923,
+          "timestampMs": 2888,
+          "confidence": 1
+        },
+        {
+          "text": " do",
+          "startMs": 2969,
+          "endMs": 3051,
+          "timestampMs": 3010,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 3109,
+          "endMs": 3178,
+          "timestampMs": 3144,
+          "confidence": 1
+        },
+        {
+          "text": " test?",
+          "startMs": 3225,
+          "endMs": 3817,
+          "timestampMs": 3521,
+          "confidence": 1
+        },
+        {
+          "text": " Did",
+          "startMs": 3991,
+          "endMs": 4142,
+          "timestampMs": 4067,
+          "confidence": 1
+        },
+        {
+          "text": " you",
+          "startMs": 4177,
+          "endMs": 4246,
+          "timestampMs": 4212,
+          "confidence": 1
+        },
+        {
+          "text": " upload",
+          "startMs": 4316,
+          "endMs": 4583,
+          "timestampMs": 4450,
+          "confidence": 1
+        },
+        {
+          "text": " the",
+          "startMs": 4618,
+          "endMs": 4688,
+          "timestampMs": 4653,
+          "confidence": 1
+        },
+        {
+          "text": " report?",
+          "startMs": 4746,
+          "endMs": 5361,
+          "timestampMs": 5054,
+          "confidence": 1
+        },
+        {
+          "text": " Did",
+          "startMs": 5477,
+          "endMs": 5616,
+          "timestampMs": 5547,
+          "confidence": 1
+        },
+        {
+          "text": " you",
+          "startMs": 5651,
+          "endMs": 5721,
+          "timestampMs": 5686,
+          "confidence": 1
+        },
+        {
+          "text": " take",
+          "startMs": 5767,
+          "endMs": 5942,
+          "timestampMs": 5855,
+          "confidence": 1
+        },
+        {
+          "text": " your",
+          "startMs": 5976,
+          "endMs": 6081,
+          "timestampMs": 6029,
+          "confidence": 1
+        },
+        {
+          "text": " medicine?",
+          "startMs": 6127,
+          "endMs": 6754,
+          "timestampMs": 6441,
+          "confidence": 1
+        },
+        {
+          "text": " If",
+          "startMs": 7195,
+          "endMs": 7311,
+          "timestampMs": 7253,
+          "confidence": 1
+        },
+        {
+          "text": " there's",
+          "startMs": 7346,
+          "endMs": 7544,
+          "timestampMs": 7445,
+          "confidence": 1
+        },
+        {
+          "text": " no",
+          "startMs": 7590,
+          "endMs": 7683,
+          "timestampMs": 7637,
+          "confidence": 1
+        },
+        {
+          "text": " reply,",
+          "startMs": 7764,
+          "endMs": 8298,
+          "timestampMs": 8031,
+          "confidence": 1
+        },
+        {
+          "text": " CareBridge",
+          "startMs": 8368,
+          "endMs": 8983,
+          "timestampMs": 8676,
+          "confidence": 1
+        },
+        {
+          "text": " reaches",
+          "startMs": 9041,
+          "endMs": 9378,
+          "timestampMs": 9210,
+          "confidence": 1
+        },
+        {
+          "text": " out",
+          "startMs": 9436,
+          "endMs": 9587,
+          "timestampMs": 9512,
+          "confidence": 1
+        },
+        {
+          "text": " in",
+          "startMs": 9633,
+          "endMs": 9693,
+          "timestampMs": 9663,
+          "confidence": 1
+        },
+        {
+          "text": " more",
+          "startMs": 9750,
+          "endMs": 9947,
+          "timestampMs": 9849,
+          "confidence": 1
+        },
+        {
+          "text": " ways:",
+          "startMs": 9993,
+          "endMs": 10574,
+          "timestampMs": 10284,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 10899,
+          "endMs": 10959,
+          "timestampMs": 10929,
+          "confidence": 1
+        },
+        {
+          "text": " voice",
+          "startMs": 11038,
+          "endMs": 11317,
+          "timestampMs": 11178,
+          "confidence": 1
+        },
+        {
+          "text": " call,",
+          "startMs": 11363,
+          "endMs": 11700,
+          "timestampMs": 11532,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 11723,
+          "endMs": 11783,
+          "timestampMs": 11753,
+          "confidence": 1
+        },
+        {
+          "text": " message,",
+          "startMs": 11851,
+          "endMs": 12327,
+          "timestampMs": 12089,
+          "confidence": 1
+        },
+        {
+          "text": " and,",
+          "startMs": 12350,
+          "endMs": 12536,
+          "timestampMs": 12443,
+          "confidence": 1
+        },
+        {
+          "text": " with",
+          "startMs": 12571,
+          "endMs": 12722,
+          "timestampMs": 12647,
+          "confidence": 1
+        },
+        {
+          "text": " consent,",
+          "startMs": 12768,
+          "endMs": 13453,
+          "timestampMs": 13111,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 13604,
+          "endMs": 13674,
+          "timestampMs": 13639,
+          "confidence": 1
+        },
+        {
+          "text": " family",
+          "startMs": 13767,
+          "endMs": 14092,
+          "timestampMs": 13930,
+          "confidence": 1
+        },
+        {
+          "text": " member.",
+          "startMs": 14150,
+          "endMs": 14568,
+          "timestampMs": 14359,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "caregiver",
+      "title": "Caregiver mode with consent",
+      "text": "In caregiver mode, a relative can receive reminders and help, with her consent, and every action is clearly shown.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-10.mp3",
+      "audioDurationSec": 7.523,
+      "leadInSec": 0.45,
+      "startFrame": 8047,
+      "durationInFrames": 531,
+      "durationSec": 8.85,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 485,
+          "endMs": 601,
+          "timestampMs": 543,
+          "confidence": 1
+        },
+        {
+          "text": " caregiver",
+          "startMs": 659,
+          "endMs": 1135,
+          "timestampMs": 897,
+          "confidence": 1
+        },
+        {
+          "text": " mode,",
+          "startMs": 1193,
+          "endMs": 1565,
+          "timestampMs": 1379,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 1739,
+          "endMs": 1808,
+          "timestampMs": 1774,
+          "confidence": 1
+        },
+        {
+          "text": " relative",
+          "startMs": 1901,
+          "endMs": 2342,
+          "timestampMs": 2122,
+          "confidence": 1
+        },
+        {
+          "text": " can",
+          "startMs": 2377,
+          "endMs": 2493,
+          "timestampMs": 2435,
+          "confidence": 1
+        },
+        {
+          "text": " receive",
+          "startMs": 2551,
+          "endMs": 2911,
+          "timestampMs": 2731,
+          "confidence": 1
+        },
+        {
+          "text": " reminders",
+          "startMs": 2958,
+          "endMs": 3561,
+          "timestampMs": 3260,
+          "confidence": 1
+        },
+        {
+          "text": " and",
+          "startMs": 3620,
+          "endMs": 3712,
+          "timestampMs": 3666,
+          "confidence": 1
+        },
+        {
+          "text": " help,",
+          "startMs": 3794,
+          "endMs": 4200,
+          "timestampMs": 3997,
+          "confidence": 1
+        },
+        {
+          "text": " with",
+          "startMs": 4293,
+          "endMs": 4455,
+          "timestampMs": 4374,
+          "confidence": 1
+        },
+        {
+          "text": " her",
+          "startMs": 4490,
+          "endMs": 4572,
+          "timestampMs": 4531,
+          "confidence": 1
+        },
+        {
+          "text": " consent,",
+          "startMs": 4618,
+          "endMs": 5268,
+          "timestampMs": 4943,
+          "confidence": 1
+        },
+        {
+          "text": " and",
+          "startMs": 5442,
+          "endMs": 5593,
+          "timestampMs": 5518,
+          "confidence": 1
+        },
+        {
+          "text": " every",
+          "startMs": 5686,
+          "endMs": 6011,
+          "timestampMs": 5849,
+          "confidence": 1
+        },
+        {
+          "text": " action",
+          "startMs": 6092,
+          "endMs": 6499,
+          "timestampMs": 6296,
+          "confidence": 1
+        },
+        {
+          "text": " is",
+          "startMs": 6557,
+          "endMs": 6650,
+          "timestampMs": 6604,
+          "confidence": 1
+        },
+        {
+          "text": " clearly",
+          "startMs": 6719,
+          "endMs": 7114,
+          "timestampMs": 6917,
+          "confidence": 1
+        },
+        {
+          "text": " shown.",
+          "startMs": 7184,
+          "endMs": 7683,
+          "timestampMs": 7434,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "continuity",
+      "title": "Care that keeps in touch",
+      "text": "Clinics get a continuity dashboard. They can see who might need a helping hand: a test still pending, a report not yet uploaded. And they can reach out with kindness before it becomes a worry.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-11.mp3",
+      "audioDurationSec": 11.964,
+      "leadInSec": 0.45,
+      "startFrame": 8554,
+      "durationInFrames": 808,
+      "durationSec": 13.467,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "Clinics",
+          "startMs": 508,
+          "endMs": 938,
+          "timestampMs": 723,
+          "confidence": 1
+        },
+        {
+          "text": " get",
+          "startMs": 984,
+          "endMs": 1123,
+          "timestampMs": 1054,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 1158,
+          "endMs": 1218,
+          "timestampMs": 1188,
+          "confidence": 1
+        },
+        {
+          "text": " continuity",
+          "startMs": 1251,
+          "endMs": 1878,
+          "timestampMs": 1565,
+          "confidence": 1
+        },
+        {
+          "text": " dashboard.",
+          "startMs": 1936,
+          "endMs": 2726,
+          "timestampMs": 2331,
+          "confidence": 1
+        },
+        {
+          "text": " They",
+          "startMs": 3051,
+          "endMs": 3202,
+          "timestampMs": 3127,
+          "confidence": 1
+        },
+        {
+          "text": " can",
+          "startMs": 3236,
+          "endMs": 3341,
+          "timestampMs": 3289,
+          "confidence": 1
+        },
+        {
+          "text": " see",
+          "startMs": 3399,
+          "endMs": 3561,
+          "timestampMs": 3480,
+          "confidence": 1
+        },
+        {
+          "text": " who",
+          "startMs": 3596,
+          "endMs": 3701,
+          "timestampMs": 3649,
+          "confidence": 1
+        },
+        {
+          "text": " might",
+          "startMs": 3759,
+          "endMs": 3921,
+          "timestampMs": 3840,
+          "confidence": 1
+        },
+        {
+          "text": " need",
+          "startMs": 3968,
+          "endMs": 4119,
+          "timestampMs": 4044,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 4154,
+          "endMs": 4214,
+          "timestampMs": 4184,
+          "confidence": 1
+        },
+        {
+          "text": " helping",
+          "startMs": 4235,
+          "endMs": 4525,
+          "timestampMs": 4380,
+          "confidence": 1
+        },
+        {
+          "text": " hand:",
+          "startMs": 4595,
+          "endMs": 5117,
+          "timestampMs": 4856,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 5291,
+          "endMs": 5361,
+          "timestampMs": 5326,
+          "confidence": 1
+        },
+        {
+          "text": " test",
+          "startMs": 5442,
+          "endMs": 5837,
+          "timestampMs": 5640,
+          "confidence": 1
+        },
+        {
+          "text": " still",
+          "startMs": 5953,
+          "endMs": 6197,
+          "timestampMs": 6075,
+          "confidence": 1
+        },
+        {
+          "text": " pending,",
+          "startMs": 6267,
+          "endMs": 6894,
+          "timestampMs": 6581,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 7010,
+          "endMs": 7079,
+          "timestampMs": 7045,
+          "confidence": 1
+        },
+        {
+          "text": " report",
+          "startMs": 7161,
+          "endMs": 7579,
+          "timestampMs": 7370,
+          "confidence": 1
+        },
+        {
+          "text": " not",
+          "startMs": 7648,
+          "endMs": 7822,
+          "timestampMs": 7735,
+          "confidence": 1
+        },
+        {
+          "text": " yet",
+          "startMs": 7869,
+          "endMs": 8020,
+          "timestampMs": 7945,
+          "confidence": 1
+        },
+        {
+          "text": " uploaded.",
+          "startMs": 8078,
+          "endMs": 8751,
+          "timestampMs": 8415,
+          "confidence": 1
+        },
+        {
+          "text": " And",
+          "startMs": 8995,
+          "endMs": 9146,
+          "timestampMs": 9071,
+          "confidence": 1
+        },
+        {
+          "text": " they",
+          "startMs": 9192,
+          "endMs": 9308,
+          "timestampMs": 9250,
+          "confidence": 1
+        },
+        {
+          "text": " can",
+          "startMs": 9366,
+          "endMs": 9483,
+          "timestampMs": 9425,
+          "confidence": 1
+        },
+        {
+          "text": " reach",
+          "startMs": 9552,
+          "endMs": 9750,
+          "timestampMs": 9651,
+          "confidence": 1
+        },
+        {
+          "text": " out",
+          "startMs": 9796,
+          "endMs": 9901,
+          "timestampMs": 9849,
+          "confidence": 1
+        },
+        {
+          "text": " with",
+          "startMs": 9935,
+          "endMs": 10051,
+          "timestampMs": 9993,
+          "confidence": 1
+        },
+        {
+          "text": " kindness",
+          "startMs": 10098,
+          "endMs": 10736,
+          "timestampMs": 10417,
+          "confidence": 1
+        },
+        {
+          "text": " before",
+          "startMs": 10794,
+          "endMs": 11062,
+          "timestampMs": 10928,
+          "confidence": 1
+        },
+        {
+          "text": " it",
+          "startMs": 11096,
+          "endMs": 11156,
+          "timestampMs": 11126,
+          "confidence": 1
+        },
+        {
+          "text": " becomes",
+          "startMs": 11189,
+          "endMs": 11526,
+          "timestampMs": 11358,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 11572,
+          "endMs": 11632,
+          "timestampMs": 11602,
+          "confidence": 1
+        },
+        {
+          "text": " worry.",
+          "startMs": 11654,
+          "endMs": 12188,
+          "timestampMs": 11921,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "care",
+      "title": "Built with care",
+      "text": "CareBridge is built with care. It explains, it never diagnoses. It confirms before it acts. And a human is always one tap away. Just voice, in your own language.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-12.mp3",
+      "audioDurationSec": 12.251,
+      "leadInSec": 0.45,
+      "startFrame": 9338,
+      "durationInFrames": 820,
+      "durationSec": 13.667,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "CareBridge",
+          "startMs": 496,
+          "endMs": 984,
+          "timestampMs": 740,
+          "confidence": 1
+        },
+        {
+          "text": " is",
+          "startMs": 1019,
+          "endMs": 1089,
+          "timestampMs": 1054,
+          "confidence": 1
+        },
+        {
+          "text": " built",
+          "startMs": 1158,
+          "endMs": 1379,
+          "timestampMs": 1269,
+          "confidence": 1
+        },
+        {
+          "text": " with",
+          "startMs": 1414,
+          "endMs": 1541,
+          "timestampMs": 1478,
+          "confidence": 1
+        },
+        {
+          "text": " care.",
+          "startMs": 1599,
+          "endMs": 2110,
+          "timestampMs": 1855,
+          "confidence": 1
+        },
+        {
+          "text": " It",
+          "startMs": 2354,
+          "endMs": 2482,
+          "timestampMs": 2418,
+          "confidence": 1
+        },
+        {
+          "text": " explains,",
+          "startMs": 2517,
+          "endMs": 3364,
+          "timestampMs": 2941,
+          "confidence": 1
+        },
+        {
+          "text": " it",
+          "startMs": 3480,
+          "endMs": 3620,
+          "timestampMs": 3550,
+          "confidence": 1
+        },
+        {
+          "text": " never",
+          "startMs": 3678,
+          "endMs": 3898,
+          "timestampMs": 3788,
+          "confidence": 1
+        },
+        {
+          "text": " diagnoses.",
+          "startMs": 3968,
+          "endMs": 4955,
+          "timestampMs": 4462,
+          "confidence": 1
+        },
+        {
+          "text": " It",
+          "startMs": 5129,
+          "endMs": 5268,
+          "timestampMs": 5199,
+          "confidence": 1
+        },
+        {
+          "text": " confirms",
+          "startMs": 5315,
+          "endMs": 5965,
+          "timestampMs": 5640,
+          "confidence": 1
+        },
+        {
+          "text": " before",
+          "startMs": 6023,
+          "endMs": 6301,
+          "timestampMs": 6162,
+          "confidence": 1
+        },
+        {
+          "text": " it",
+          "startMs": 6336,
+          "endMs": 6406,
+          "timestampMs": 6371,
+          "confidence": 1
+        },
+        {
+          "text": " acts.",
+          "startMs": 6452,
+          "endMs": 7068,
+          "timestampMs": 6760,
+          "confidence": 1
+        },
+        {
+          "text": " And",
+          "startMs": 7346,
+          "endMs": 7486,
+          "timestampMs": 7416,
+          "confidence": 1
+        },
+        {
+          "text": " a",
+          "startMs": 7532,
+          "endMs": 7592,
+          "timestampMs": 7562,
+          "confidence": 1
+        },
+        {
+          "text": " human",
+          "startMs": 7613,
+          "endMs": 7962,
+          "timestampMs": 7788,
+          "confidence": 1
+        },
+        {
+          "text": " is",
+          "startMs": 8031,
+          "endMs": 8136,
+          "timestampMs": 8084,
+          "confidence": 1
+        },
+        {
+          "text": " always",
+          "startMs": 8205,
+          "endMs": 8612,
+          "timestampMs": 8409,
+          "confidence": 1
+        },
+        {
+          "text": " one",
+          "startMs": 8705,
+          "endMs": 8960,
+          "timestampMs": 8833,
+          "confidence": 1
+        },
+        {
+          "text": " tap",
+          "startMs": 9007,
+          "endMs": 9239,
+          "timestampMs": 9123,
+          "confidence": 1
+        },
+        {
+          "text": " away.",
+          "startMs": 9297,
+          "endMs": 9819,
+          "timestampMs": 9558,
+          "confidence": 1
+        },
+        {
+          "text": " Just",
+          "startMs": 10098,
+          "endMs": 10377,
+          "timestampMs": 10238,
+          "confidence": 1
+        },
+        {
+          "text": " voice,",
+          "startMs": 10493,
+          "endMs": 11108,
+          "timestampMs": 10801,
+          "confidence": 1
+        },
+        {
+          "text": " in",
+          "startMs": 11282,
+          "endMs": 11398,
+          "timestampMs": 11340,
+          "confidence": 1
+        },
+        {
+          "text": " your",
+          "startMs": 11445,
+          "endMs": 11561,
+          "timestampMs": 11503,
+          "confidence": 1
+        },
+        {
+          "text": " own",
+          "startMs": 11619,
+          "endMs": 11758,
+          "timestampMs": 11689,
+          "confidence": 1
+        },
+        {
+          "text": " language.",
+          "startMs": 11828,
+          "endMs": 12443,
+          "timestampMs": 12136,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "finale",
+      "title": "CareBridge — Just say what’s wrong",
+      "text": "CareBridge. Just say what's wrong.",
+      "hasAudio": true,
+      "audioFile": "audio/scene-13.mp3",
+      "audioDurationSec": 2.168,
+      "leadInSec": 0.45,
+      "startFrame": 10134,
+      "durationInFrames": 365,
+      "durationSec": 6.083,
+      "clipFile": null,
+      "hasExactTimestamps": true,
+      "words": [
+        {
+          "text": "CareBridge.",
+          "startMs": 520,
+          "endMs": 1181,
+          "timestampMs": 851,
+          "confidence": 1
+        },
+        {
+          "text": " Just",
+          "startMs": 1390,
+          "endMs": 1565,
+          "timestampMs": 1478,
+          "confidence": 1
+        },
+        {
+          "text": " say",
+          "startMs": 1588,
+          "endMs": 1704,
+          "timestampMs": 1646,
+          "confidence": 1
+        },
+        {
+          "text": " what's",
+          "startMs": 1727,
+          "endMs": 1901,
+          "timestampMs": 1814,
+          "confidence": 1
+        },
+        {
+          "text": " wrong.",
+          "startMs": 1924,
+          "endMs": 2308,
+          "timestampMs": 2116,
+          "confidence": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-11-30T17:04:53.155Z",
+  "landingTiming": {
+    "domContentLoadedMs": 248,
+    "loadEventMs": 249,
+    "fcpMs": 596
+  },
+  "totalJsKb": 740,
+  "totalCssKb": 55
+}

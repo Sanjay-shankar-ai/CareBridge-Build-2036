@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #1c1b1a;
+    font-family: "DM Sans", "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans Telugu", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+}
+
+.font-serif-title {
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.font-tamil {
+  font-family: "Noto Sans Tamil", "DM Sans", sans-serif;
+}
+
+.font-hindi {
+  font-family: "Noto Sans Devanagari", "DM Sans", sans-serif;
+}
+
+.font-telugu {
+  font-family: "Noto Sans Telugu", "DM Sans", sans-serif;
+}
+
+.b2036-card {
+  background-color: #f8f5ee;
+  border: 1px solid #e2ddd0;
+  border-radius: 16px;
+}
+
+.b2036-card-white {
+  background-color: #ffffff;
+  border: 1px solid #e2ddd0;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(28, 27, 26, 0.04);
+}
+
+.b2036-card-olive {
+  background-color: #f0f3ea;
+  border: 1px solid #cdd7bc;
+  border-radius: 16px;
+}
+
+.b2036-card-red {
+  background-color: #fdf2f2;
+  border: 1px solid #f2c6c6;
+  border-radius: 16px;
+}
+
+@page {
+  size: 1920px 1080px;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: 1920px;
+    margin: 0;
+    padding: 0;
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .print-slide-page {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .print-slide-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}

@@ -1,0 +1,7 @@
+.env
+node_modules/
+out/
+.remotion/
+public/uploaded-base.mp4
+.DS_Store
+*.log

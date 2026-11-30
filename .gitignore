@@ -1,0 +1,30 @@
+# Environment & secrets
+backend/.env
+.env
+.env.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+backend/encrypted_uploads/
+
+# Node / Frontend / Decks
+node_modules/
+dist/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Demo Video / Remotion large local media & browser cache
+demo-video/public/uploaded-base.mp4
+demo-video/out/
+.remotion/

@@ -1,0 +1,308 @@
+AI MAVERICKS · HEALTHCARE ACCESS · INDIA RUNS ON VOICE
+CareBridge:
+Just say what’s wrong.
+A voice-first healthcare journey, from the first symptom to the follow-up, in the patient’s
+own language.
+Team Ai_Mavericks: Sanjay S, Hariharan S
+தமிழ் · हिन्दी · తెలుగు · English
+CareBridge
+01 / 11
+
+
+
+SUMMARY OF KEY POINTS
+The whole pitch, in four points.
+01
+PROBLEM AND SOLUTION
+Seeing a doctor means searching, booking, tests,
+reports and medical terms, mostly typed and read.
+CareBridge turns the whole journey into one voice
+conversation.
+02
+WHO IT IS FOR
+Patients, the relatives who help them, and their
+clinics, starting with people most comfortable
+speaking Tamil, Hindi, Telugu or English.
+03
+WHAT IT DEPENDS ON
+Wispr Flow, a language model, text-to-speech, clinic
+data and messaging. Each sits behind a swappable
+adapter with a fallback.
+04
+LAUNCH PLAN
+A 6-week pilot with 1 to 2 partner clinics in
+Bengaluru, then labs, caregiver mode and more
+cities over eight months.
+CareBridge
+02 / 11
+
+
+
+SECTION 1 · PROBLEM AND SOLUTION
+The problem: seeing a doctor asks a lot.
+WHO HAS IT
+People who need to see a doctor, especially those most
+comfortable speaking Tamil, Hindi, Telugu or another Indian
+language, older patients, and families helping a relative.
+WHAT THE PROBLEM IS
+It means searching, comparing, booking, remembering tests,
+uploading reports and understanding medical terms. Most
+steps rely on typing, reading and forms, which asks a lot
+when someone is unwell.
+WHAT IT LEADS TO
+01 Tests that get delayed.
+02 Reports that are hard to
+understand.
+03 Follow-up visits that are missed.
+Published scale: In India, 315M adults live with hypertension (35.5%) and 101M with diabetes (11.4%) requiring regular visits and tests
+(ICMR-INDIAB, The Lancet, 2023), while 842M+ people use the internet in Indian languages (IAMAI-Kantar ICUBE, 2024).
+CareBridge
+03 / 11
+
+
+
+SECTION 1 · PROBLEM AND SOLUTION
+The solution: one voice conversation.
+01
+Speak the problem. A clear symptom summary, with warning-sign checks.
+02
+Choose by voice. Four options read aloud: earliest, best fit, lowest cost, same doctor.
+A spoken yes confirms.
+03
+Doctor brief. The doctor receives a one-page pre-visit summary.
+04
+Tests in plain words. Lab options, prices and preparation reminders.
+05
+Report explained. Value by value (normal, slightly off, needs attention) — never
+diagnosed.
+06
+Gentle follow-ups. Reminders and, with consent, family alerts.
+07
+Voice recap. A short spoken summary after the visit.
+WHAT IS BUILT TODAY
+A working prototype covering
+the voice conversation,
+four-option booking with
+voice confirmation, report
+explanation and the doctor
+dashboard.
+CareBridge
+04 / 11
+
+
+
+SECTION 2 · WHO IT IS FOR
+Our users: three people, one journey.
+01 THE PATIENT
+Lakshmi, 68 தமிழ்
+Who they are
+Example persona. Speaks Tamil and
+manages regular visits.
+What they need
+To be understood and to stay in control
+of her care.
+How CareBridge helps
+She speaks, chooses and confirms in
+her own language.
+02 THE CAREGIVER
+A relative
+Who they are
+A family member who helps, always
+with consent.
+What they need
+Clarity about the plan and timely
+reminders.
+How CareBridge helps
+Keeps them informed, with every
+action visible.
+03 THE DOCTOR AND CLINIC
+The care team
+Who they are
+Neighbourhood doctors and front-desk
+teams.
+What they need
+Consultation time for care, and
+continuity after the visit.
+How CareBridge helps
+A one-page brief before and
+follow-through after.
+CareBridge
+05 / 11
+
+
+
+SECTION 2 · WHO IT IS FOR
+How many of them there could be.
+(a)
+Supported-language internet users (top-down): ~470M people (56% ×
+842M)
+842M+ Indic-language internet users (IAMAI-Kantar ICUBE, 2024); Hindi 43.6%,
+Telugu 6.7%, Tamil 5.7% = 56.0% of India (Census of India, 2011).
+(b)
+Adults with recurring care need (our assumption): 25% share → ~118M
+adults
+Conservative vs. 35.5% adult hypertension prevalence (ICMR-INDIAB, The
+Lancet, 2023).
+(c)
+Starting city clinics (Bengaluru Urban): 6,900+ registered facilities
+Private medical establishments under Karnataka KPME records; we target 500
+neighborhood clinics first.
+(d)
+Reachable starting market (our assumption): ~750K active patients /
+year
+500 target Bengaluru clinics × 1,500 active patients per clinic per year (our
+estimate).
+ESTIMATES (NOT CLAIMS)
+Starting market (500 Bengaluru clinics)
+~750K
+→ Expansion market (Tamil, Hindi, Telugu)
+~118M
+FIRST-YEAR TARGET (OUR ASSUMPTION)
+20 partner clinics × 1,500 active patients × 20%
+voice opt-in = 6,000 active patients in year one.
+CareBridge
+06 / 11
+
+
+
+SECTION 3 · WHAT IT DEPENDS ON
+The tools and services we use.
+SERVICE
+WHAT IT DOES FOR US
+STATUS
+Wispr Flow
+Voice input and dictation in the patient’s language. Dictation works in prototype; direct API
+prepared and planned.
+Prototype · API planned
+Language model
+Symptom summaries, plain-language report explanations, and answers from the patient’s
+own report.
+In the prototype
+Text-to-speech
+Spoken replies in Indian languages, since Wispr provides speech input only.
+In the prototype
+Clinic & lab data
+Doctor slots, consultation fees and lab prices synced from partner clinics.
+Planned
+Messaging & calling
+WhatsApp, SMS and voice calls for gentle follow-up reminders.
+Planned
+Hosting & database
+Web hosting, API server and encrypted database for patient and clinic journeys.
+In the prototype
+Consent & privacy
+Explicit consent gates and health-data privacy practices audited before pilot launch.
+Prototype · Audit planned
+CareBridge
+07 / 11
+
+
+
+SECTION 3 · WHAT IT DEPENDS ON
+If a service becomes costly or stops working.
+DEPENDENCY
+RISK
+WHAT WE DO
+Voice input
+(Wispr Flow)
+Per-minute fees scaling with use;
+outage.
+Cost: usage caps, clinic-funded tiers. Fallback: swappable speech provider or
+typed input.
+Language model
+Token costs on long visits; API
+downtime.
+Cost: cache repeated phrases, tiered smaller models. Fallback: second model
+or human handoff.
+Text-to-speech
+Per-character pricing; voice outage.
+Cost: shorter replies, cached audio. Fallback: second TTS provider or browser
+voices.
+Clinic data
+& messaging
+Per-message call/WhatsApp/SMS
+fees; outage.
+Cost: clinic-funded plans, cadence caps. Fallback: cached slots, phone call or
+human handoff.
+Swappable design: Every external service sits behind a swappable adapter, so replacing one does not change the product.
+Privacy & safety: Health data is stored encrypted, shared only with consent, and never used to diagnose.
+CareBridge
+08 / 11
+
+
+
+SECTION 4 · LAUNCH PLAN
+How we reach our first users.
+01
+Start with 1 to 2 partner clinics in Bengaluru where the product is tested.
+02
+Onboard doctors first to fit pre-visit briefs and follow-ups to clinic work.
+03
+Invite existing patients at the front desk with a simple QR code and
+staff-assisted first use.
+04
+Offer a family helper option with explicit consent for older patients who want a
+relative involved.
+05
+Run a 6-week pilot in Tamil (தமிழ்), Hindi (हिन्दी) and English, collecting weekly
+feedback from patients and doctors.
+FIRST-USER PILOT GOAL
+Target for our 6-week Bengaluru
+pilot (goal, not claim):
+1 to 2 clinics
+150 to 250
+patients
+Our assumption: ~15 to 20
+consented patients onboarded per
+clinic each week, reviewed weekly
+before expanding.
+CareBridge
+09 / 11
+
+
+
+SECTION 4 · LAUNCH PLAN
+How we grow.
+PHASE 1
+Weeks 1 to 6
+Pilot with the first clinics in Bengaluru
+across Tamil, Hindi and English —
+appointments, tests and report
+explanations.
+PHASE 2
+Months 2 to 4
+Add partner labs and caregiver mode,
+launch the clinic continuity dashboard,
+and improve from patient and doctor
+feedback.
+PHASE 3
+Months 4 to 8
+More clinics, cities and languages,
+adding Telugu (తెలుగు) and further
+languages through lab and clinic
+partnerships.
+HOW WE WILL MEASURE SUCCESS
+Pilot goals — not pre-pilot claims
+Follow-up completion rate
+Share of patients who
+understood their report
+Consultation time saved
+Repeat use across visits
+Revenue direction (planned): Monthly per-clinic SaaS subscription after pilot validation — free for patients and caregivers.
+CareBridge
+10 / 11
+
+
+
+CLOSING
+CareBridge.
+Just say what’s wrong.
+WHAT WE NEED NEXT
+Partner clinics for the pilot.
+TEAM AI_MAVERICKS
+Sanjay S, Hariharan S
+VOICE TECHNOLOGY
+Voice input with Wispr Flow
+தமிழ் · हिन्दी · తెలుగు · English
+CareBridge
+11 / 11

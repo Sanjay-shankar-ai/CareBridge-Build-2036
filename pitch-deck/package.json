@@ -1,0 +1,31 @@
+{
+  "name": "carebridge-pitch-deck",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CareBridge text-only 16:9 editorial pitch deck (React + Vite + Tailwind + Playwright PDF export)",
+  "scripts": {
+    "audit": "node scripts/audit-copy.mjs",
+    "preview": "vite --port 5188 --open",
+    "build": "vite build",
+    "stills": "node scripts/audit-copy.mjs && node scripts/export-deck.mjs --stills-only",
+    "export": "node scripts/audit-copy.mjs && node scripts/export-deck.mjs && python scripts/verify-pdf-text.py"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.2.5",
+    "@fontsource/fraunces": "^5.2.5",
+    "@fontsource/noto-sans-devanagari": "^5.2.5",
+    "@fontsource/noto-sans-tamil": "^5.2.5",
+    "@fontsource/noto-sans-telugu": "^5.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "pdf-lib": "^1.17.1",
+    "playwright": "^1.51.1",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.7"
+  }
+}
